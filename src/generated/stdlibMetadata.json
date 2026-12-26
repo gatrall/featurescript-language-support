@@ -127,6 +127,32 @@
       ]
     },
     {
+      "name": "AnnotationAttachmentLocation",
+      "module": "annotationattachmentlocation.gen.fs",
+      "members": [
+        {
+          "name": "BOTTOM_MIDDLE",
+          "module": "annotationattachmentlocation.gen.fs"
+        },
+        {
+          "name": "LEFT_MIDDLE",
+          "module": "annotationattachmentlocation.gen.fs"
+        },
+        {
+          "name": "OPPOSITE_LEADER_EDGE",
+          "module": "annotationattachmentlocation.gen.fs"
+        },
+        {
+          "name": "RIGHT_MIDDLE",
+          "module": "annotationattachmentlocation.gen.fs"
+        },
+        {
+          "name": "TOP_MIDDLE",
+          "module": "annotationattachmentlocation.gen.fs"
+        }
+      ]
+    },
+    {
       "name": "AnnotationDimensionDirection",
       "module": "annotationdimensiondirection.gen.fs",
       "members": [
@@ -145,6 +171,24 @@
         {
           "name": "SPECIFIC",
           "module": "annotationdimensiondirection.gen.fs"
+        }
+      ]
+    },
+    {
+      "name": "AttachmentOption",
+      "module": "mateConnector.fs",
+      "members": [
+        {
+          "name": "NONE",
+          "module": "mateConnector.fs"
+        },
+        {
+          "name": "TO_OWNER",
+          "module": "mateConnector.fs"
+        },
+        {
+          "name": "TO_SELECTION",
+          "module": "mateConnector.fs"
         }
       ]
     },
@@ -194,49 +238,49 @@
     },
     {
       "name": "BendAlignment",
-      "module": "sheetMetalBend.fs",
+      "module": "sheetMetalBendUtils.fs",
       "members": [
         {
           "name": "BEND_LINE",
-          "module": "sheetMetalBend.fs"
+          "module": "sheetMetalBendUtils.fs"
         },
         {
           "name": "BENT_EDGE",
-          "module": "sheetMetalBend.fs"
+          "module": "sheetMetalBendUtils.fs"
         },
         {
           "name": "BENT_INSIDE",
-          "module": "sheetMetalBend.fs"
+          "module": "sheetMetalBendUtils.fs"
         },
         {
           "name": "BENT_MIDPLANE",
-          "module": "sheetMetalBend.fs"
+          "module": "sheetMetalBendUtils.fs"
         },
         {
           "name": "BENT_OUTSIDE",
-          "module": "sheetMetalBend.fs"
+          "module": "sheetMetalBendUtils.fs"
         },
         {
           "name": "HELD_EDGE",
-          "module": "sheetMetalBend.fs"
+          "module": "sheetMetalBendUtils.fs"
         }
       ]
     },
     {
       "name": "BendAngleControlType",
-      "module": "sheetMetalBend.fs",
+      "module": "sheetMetalBendUtils.fs",
       "members": [
         {
           "name": "ALIGN_GEOMETRY",
-          "module": "sheetMetalBend.fs"
+          "module": "sheetMetalBendUtils.fs"
         },
         {
           "name": "ANGLE_FROM_DIRECTION",
-          "module": "sheetMetalBend.fs"
+          "module": "sheetMetalBendUtils.fs"
         },
         {
           "name": "BEND_ANGLE",
-          "module": "sheetMetalBend.fs"
+          "module": "sheetMetalBendUtils.fs"
         }
       ]
     },
@@ -683,6 +727,40 @@
       ]
     },
     {
+      "name": "ConfigurationInputType",
+      "module": "configurationInfo.fs",
+      "members": [
+        {
+          "name": "ANGLE",
+          "module": "configurationInfo.fs"
+        },
+        {
+          "name": "BOOLEAN",
+          "module": "configurationInfo.fs"
+        },
+        {
+          "name": "ENUM",
+          "module": "configurationInfo.fs"
+        },
+        {
+          "name": "INTEGER",
+          "module": "configurationInfo.fs"
+        },
+        {
+          "name": "LENGTH",
+          "module": "configurationInfo.fs"
+        },
+        {
+          "name": "REAL",
+          "module": "configurationInfo.fs"
+        },
+        {
+          "name": "STRING",
+          "module": "configurationInfo.fs"
+        }
+      ]
+    },
+    {
       "name": "ConstrainedSurfaceType",
       "module": "constrainedSurface.fs",
       "members": [
@@ -738,6 +816,10 @@
         },
         {
           "name": "EQUAL_CURVATURE",
+          "module": "constrainttype.gen.fs"
+        },
+        {
+          "name": "EQUAL_CURVATURE_G3",
           "module": "constrainttype.gen.fs"
         },
         {
@@ -1029,7 +1111,15 @@
           "module": "curvetype.gen.fs"
         },
         {
+          "name": "CONIC",
+          "module": "curvetype.gen.fs"
+        },
+        {
           "name": "ELLIPSE",
+          "module": "curvetype.gen.fs"
+        },
+        {
+          "name": "INTERSECTION",
           "module": "curvetype.gen.fs"
         },
         {
@@ -1263,6 +1353,24 @@
       ]
     },
     {
+      "name": "DimensionMeasurementReferenceType",
+      "module": "dimensionmeasurementreferencetype.gen.fs",
+      "members": [
+        {
+          "name": "AXIS",
+          "module": "dimensionmeasurementreferencetype.gen.fs"
+        },
+        {
+          "name": "MAXIMUM",
+          "module": "dimensionmeasurementreferencetype.gen.fs"
+        },
+        {
+          "name": "MINIMUM",
+          "module": "dimensionmeasurementreferencetype.gen.fs"
+        }
+      ]
+    },
+    {
       "name": "Direction",
       "module": "helix.fs",
       "members": [
@@ -1323,6 +1431,24 @@
       ]
     },
     {
+      "name": "EdgeAdjacentEntityType",
+      "module": "queryVariable.fs",
+      "members": [
+        {
+          "name": "ALL",
+          "module": "queryVariable.fs"
+        },
+        {
+          "name": "EDGE",
+          "module": "queryVariable.fs"
+        },
+        {
+          "name": "FACE",
+          "module": "queryVariable.fs"
+        }
+      ]
+    },
+    {
       "name": "EdgeBlendType",
       "module": "sheetMetalCornerBreak.fs",
       "members": [
@@ -1377,6 +1503,24 @@
         {
           "name": "WIRE",
           "module": "edgetopology.gen.fs"
+        }
+      ]
+    },
+    {
+      "name": "EditPointMode",
+      "module": "editCurve.fs",
+      "members": [
+        {
+          "name": "UVN_CONTROL_POLYGON",
+          "module": "editCurve.fs"
+        },
+        {
+          "name": "UVN_TANGENT",
+          "module": "editCurve.fs"
+        },
+        {
+          "name": "XYZ",
+          "module": "editCurve.fs"
         }
       ]
     },
@@ -1521,6 +1665,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "ANNOTATION_SYMBOL_NOT_SUPPORTED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "ASSEMBLY_ANIMATE_MATE_START_AFTER_END",
           "module": "errorstringenum.gen.fs"
         },
@@ -1542,6 +1690,14 @@
         },
         {
           "name": "ASSEMBLY_CONTEXT_INVALID_REFERENCE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "ASSEMBLY_COSMETIC_CONFIG_NOT_AT_DEFAULT",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "ASSEMBLY_COSMETIC_CONFIG_NOT_SUPPORTED",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -1653,6 +1809,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "ASSEMBLY_NAMED_POSITIONS_LOCK_RIGID",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "ASSEMBLY_NAMED_POSITIONS_LOCKED_SUBASSEMBLY_FOUND",
           "module": "errorstringenum.gen.fs"
         },
@@ -1686,6 +1846,10 @@
         },
         {
           "name": "ASSEMBLY_NAMED_POSITIONS_SUBASSEMBLY_OUTSIDE_MATE_LIMIT",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "ASSEMBLY_NAMED_POSITIONS_UNLOCKING_UNLOCKED",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -1806,6 +1970,18 @@
         },
         {
           "name": "ASSEMBLY_WRONG_ELEMENT_TYPE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "ASYNC_SIMULATION_ALREADY_COMPLETE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "ASYNC_SIMULATION_INVALID_POSITION",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "ASYNC_SIMULATION_VERSION_NOT_SELECTED",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -2121,6 +2297,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "BSURF_BOUNDARY_CONDITIONS_RELAXED_INFO",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "BSURF_CONVERGENCE_CURVES",
           "module": "errorstringenum.gen.fs"
         },
@@ -2134,6 +2314,14 @@
         },
         {
           "name": "BSURF_INCONSISTENT_BOUNDARY_CONDITIONS",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "BSURF_INCONSISTENT_BOUNDARY_CURVATURE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "BSURF_INCONSISTENT_BOUNDARY_TANGENT",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -2689,6 +2877,34 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "CUSTOM_STANDARD_CONTENT_TAG_BODIES_ALREADY_TAGGED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "CUSTOM_STANDARD_CONTENT_TAG_COMPOSITE_PART_TOO_MANY_CONSTITUENTS",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "CUSTOM_STANDARD_CONTENT_TAG_NO_FEATURE_PATTERN",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "CUSTOM_STANDARD_CONTENT_TAG_PART_CONSUMED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "CUSTOM_STANDARD_CONTENT_TAG_PART_NOT_SOLID",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "CUSTOM_STANDARD_CONTENT_TAG_SELECT_SOMETHING",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "CYCLE_OF_ONLY_MATE_CONNECTORS",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "DECAL_HORIZONTAL_REFERENCE_INVALID_ENTITY",
           "module": "errorstringenum.gen.fs"
         },
@@ -2754,6 +2970,14 @@
         },
         {
           "name": "DERIVED_NO_ACTIVE_SM_COMPOSITE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "DERIVED_NO_CLOSED_COMPOSITE_WITH_SM_ERROR",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "DERIVED_NO_CLOSED_COMPOSITE_WITH_SM_WARNING",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -2970,6 +3194,10 @@
         },
         {
           "name": "DRAWING_EMPTY_SECTION_TARGET_BODY",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "DRAWING_EMPTY_VIEW_CORRESPONDENCE_FAILED",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -3222,6 +3450,10 @@
         },
         {
           "name": "EXPORT_ASSEMBLY_CREATE_INSTANCE_FAILED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "EXPORT_ASSEMBLY_TOO_LARGE",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -3753,6 +3985,14 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "FGS_SIMULATION_TOO_MANY_CONTACT_PAIRS",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "FGS_SOLID_MESH_WITH_BOUNDARY_EDGES",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "FGS_STREAM_ERROR",
           "module": "errorstringenum.gen.fs"
         },
@@ -3762,6 +4002,10 @@
         },
         {
           "name": "FGS_THICKNESS_UNCLOSED_INPUT",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "FGS_TS_SOLVER_ISSUE_INTERNAL_ERROR_NO_CLEAR_USER_FIX",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -3933,7 +4177,23 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "FIT_SPLINE_LENGTH_CONVERGENCE_FAILURE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "FIT_SPLINE_LENGTH_NO_DOF",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "FIT_SPLINE_LENGTH_NO_LINE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "FIT_SPLINE_NEED_DIRECTION_FOR_CURVATURE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "FIT_SPLINE_NEGATIVE_TARGET_LENGTH",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -3962,6 +4222,10 @@
         },
         {
           "name": "FIXED_PART_REQUIRED_FOR_SIMULATION",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "FIXED_PART_REQUIRED_FOR_SIMULATION_NO_BOUNDARY_CONDITION",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -4257,6 +4521,14 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "GENERATIVE_KEEP_IN_CONFLICTS_WITH_KEEP_OUT",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "GENERATIVE_KEEP_OUT_CONFLICTS_WITH_PART_INSTANCE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "GENERATIVE_RUN_WAS_CANCELED",
           "module": "errorstringenum.gen.fs"
         },
@@ -4401,6 +4673,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "HOLE_NOT_SUPPORTED_FOR_PCB",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "HOLE_PARAMS_OVERRIDDEN_INFO",
           "module": "errorstringenum.gen.fs"
         },
@@ -4458,6 +4734,14 @@
         },
         {
           "name": "IMPORT_SCALING_NON_MESH_DATA",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "IMPORT_STUDIO_INTERMEDIATE_UNAVAILABLE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "IMPORT_STUDIO_TRANSLATION_REQUEST_UNAVAILABLE",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -4646,6 +4930,10 @@
         },
         {
           "name": "LOFT_GUIDE_INFO",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "LOFT_GUIDE_NOT_SMOOTH",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -4841,6 +5129,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "MATE_CONNECTOR_STACKED_AND_MULTIPLE_ENTITIES",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "MATE_GROUP_OCCURRENCES_UNRESOLVED",
           "module": "errorstringenum.gen.fs"
         },
@@ -4886,6 +5178,10 @@
         },
         {
           "name": "MATE_WITHIN_SAME_GROUP",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "MATECONNECTOR_ATTACH_TO_NOT_RESOLVED",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -4942,6 +5238,10 @@
         },
         {
           "name": "MATERIAL_LACKS_REQUIRED_PROPERTY_FOR_SIMULATION",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "MATERIAL_VARIABLE_NOT_MATERIAL",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -5082,6 +5382,10 @@
         },
         {
           "name": "MUTUAL_TRIM_GENERIC_ERROR",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "MUTUAL_TRIM_NON_CONTIGUOUS_FACE_SELECTION",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -5521,6 +5825,54 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "PCB_HOLE_ALREADY_TAGGED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_HOLE_DUPLICATE_HOLE_ID",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_HOLE_FACE_ON_OUTLINE_OF_REGION",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_HOLE_INTERIOR_FACES_MUST_BELONG_TO_SAME_BODY",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_HOLE_INTERIOR_FACES_MUST_BELONG_TO_SAME_HOLE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_HOLE_LESS_THAN_2_PARALLEL_FACES",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_HOLE_MORE_THAN_2_PARALLEL_FACES",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_HOLE_NO_BASE_PLANE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_HOLE_NO_INTERIOR_FACE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_K_FACTOR_NOT_SUPPORTED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_NON_PLANAR_WALL_NOT_SUPPORTED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "PCB_PARTS_TO_UNFOLD_MISMATCH",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "PERIODIC_2D_BOUNDARY_BSPLINECURVE_NOT_CLOSED",
           "module": "errorstringenum.gen.fs"
         },
@@ -5669,6 +6021,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "RENDERER_FAILED_TO_LOAD_DISPLAY_DATA",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "RENDERER_FAILED_TO_RENDER",
           "module": "errorstringenum.gen.fs"
         },
@@ -5745,6 +6101,14 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "REST_ASSEMBLY_MISSING_MATE_FEATURE_ID",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "REST_ASSEMBLY_MISSING_MATE_OWNER_OCCURRENCE_PATH",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "REST_ASSEMBLY_MISSING_TRANSFORM_GROUPS",
           "module": "errorstringenum.gen.fs"
         },
@@ -5786,6 +6150,10 @@
         },
         {
           "name": "REST_ASSEMBLY_VERSION_SUPPORTED_ONLY_FOR_EXTERNAL_REFERENCES",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "REST_EMPTY_REQUEST_BODY",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -6069,6 +6437,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SELECT_MATERIAL_DATA",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SELECTED_NON_MATCHING_SIZE",
           "module": "errorstringenum.gen.fs"
         },
@@ -6301,6 +6673,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SHEET_METAL_DERIP_FAILED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SHEET_METAL_END_DONE",
           "module": "errorstringenum.gen.fs"
         },
@@ -6322,6 +6698,10 @@
         },
         {
           "name": "SHEET_METAL_FACE_PATTERN_PARTIAL_FLOATING_WALL",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_FAILED_TO_GET_FLAT_TRANSFORM",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -6469,6 +6849,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SHEET_METAL_HEM_ROLLED_NOT_SUPPORTED_FOR_PCB",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SHEET_METAL_HEM_TEAR_DROP_GAP_TOO_LARGE",
           "module": "errorstringenum.gen.fs"
         },
@@ -6493,7 +6877,43 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SHEET_METAL_JOG_BEND_ANGLE_UPDATED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_JOG_BLIND_NOMINAL",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_JOG_BLIND_OUTSIDE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_JOG_OPPOSITE_DIRECTION",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_JOG_STRETCH_CLIPPED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_JOG_THICKNESS_NOMINAL",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_JOG_THICKNESS_OUTSIDE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_JOG_UP_TO_ENTITY",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SHEET_METAL_JOINT_FAIL_ADJACENT_FACES",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_JOINT_K_FACTOR",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -6717,6 +7137,50 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SHEET_METAL_UNFOLD_ENTITY_NOT_WALL_OR_JOINT",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_HOLD_ENTITY_NOT_ON_PART",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_HOLD_ENTITY_NOT_WALL_OR_BOUNDARY_EDGE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_JOINT_NO_TYPE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_JOINT_NOT_A_BEND",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_NO_BEND_OR_ROLLED_WALL_SELECTED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_NO_HOLD_ENTITY",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_NO_PART_SELECTED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_NOTHING_TO_UNFOLD",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_SELECT_FROM_SAME_PART",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL_UNFOLD_SINGLE_HOLD_ENTITY",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SHEET_METAL_USE_CORNER_BREAK_INFO",
           "module": "errorstringenum.gen.fs"
         },
@@ -6741,7 +7205,43 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SIMULATION_ASSEMBLY_EXCEEDS_INSTANCE_COUNT_LIMIT",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SIMULATION_ASSEMBLY_HAS_UNSUPPORTED_MATES",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_BOUNDARY_CONDITION_ALL_CONSTRAINTS_DISABLED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_BOUNDARY_CONDITION_DIRECTION_NOT_SPECIFIED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_BOUNDARY_CONDITION_DIRECTION_QUERY_FAILED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_BOUNDARY_CONDITION_INSTANCE_NOT_SPECIFIED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_BOUNDARY_CONDITION_INSTANCE_SUPPRESSED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_BOUNDARY_CONDITION_REGION_QUERY_EMPTY",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_BOUNDARY_CONDITION_REGION_QUERY_FAILED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_FEATURE_HAS_ERROR",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -6758,6 +7258,10 @@
         },
         {
           "name": "SIMULATION_LOAD_DIRECTION_QUERY_FAILED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_LOAD_HAS_ERROR",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -6810,6 +7314,22 @@
         },
         {
           "name": "SIMULATION_MATERIAL_PROPERTY_OUTSIDE_REQUIRED_BOUNDS",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_RIGID_INSTANCE_MATERIAL_PROPERTY_OUTSIDE_REQUIRED_BOUNDS",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_RIGID_INSTANCE_NOT_SPECIFIED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_RIGID_INSTANCE_SUPPRESSED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SIMULATION_TIMEOUT",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -6981,6 +7501,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SKETCH_CURVE_WITH_NON_PERIODIC_UNBOUNDED_GEOMETRY",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SKETCH_DELETE_FAILED",
           "module": "errorstringenum.gen.fs"
         },
@@ -7077,6 +7601,14 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SKETCH_EQUAL_FLOW_FAILED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SKETCH_EQUAL_FLOW_INPUT_ERROR",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SKETCH_EQUAL_INPUT_ERROR",
           "module": "errorstringenum.gen.fs"
         },
@@ -7134,6 +7666,10 @@
         },
         {
           "name": "SKETCH_FIX_ONE_ENT",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SKETCH_FLOW_CONSTRAINT_SPLINE_AND_HANDLE",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -7573,6 +8109,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SKETCH_TIMED_OUT",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SKETCH_TRANSFORM_FAILED",
           "module": "errorstringenum.gen.fs"
         },
@@ -7618,6 +8158,10 @@
         },
         {
           "name": "SKETCH_VERTICAL_FAILED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SM_BEND_ANGLE_TOO_SMALL",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -7805,6 +8349,10 @@
           "module": "errorstringenum.gen.fs"
         },
         {
+          "name": "SWEEP_EXTEND_HAS_NO_EFFECT",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
           "name": "SWEEP_FAILED",
           "module": "errorstringenum.gen.fs"
         },
@@ -7814,6 +8362,10 @@
         },
         {
           "name": "SWEEP_MIXED_PROFILE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SWEEP_MULTIPROFILE_SCALE_NOT_ALLOWED",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -7834,6 +8386,14 @@
         },
         {
           "name": "SWEEP_PROFILE_FAILED",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SWEEP_SCALE_LESS_THAN_ZERO",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SWEEP_SCALE_REQUIRE_TANGENT_PATH",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -7858,6 +8418,26 @@
         },
         {
           "name": "SWEEP_SURF_NO_CURVE_PROFILE",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SWEEP_TWIST_ANGLE_EXCEEDS_LIMITS",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SWEEP_TWIST_NON_MANIFOLD",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SWEEP_TWIST_PITCH_EXCEEDS_LIMITS",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SWEEP_TWIST_REQUIRE_TANGENT_PATH",
+          "module": "errorstringenum.gen.fs"
+        },
+        {
+          "name": "SWEEP_TWIST_SCALE_REQUIRE_TANGENT_PATH",
           "module": "errorstringenum.gen.fs"
         },
         {
@@ -8619,6 +9199,10 @@
       "module": "faulttype.gen.fs",
       "members": [
         {
+          "name": "BODY_BAD_REGIONS",
+          "module": "faulttype.gen.fs"
+        },
+        {
           "name": "BODY_INSIDE_OUT",
           "module": "faulttype.gen.fs"
         },
@@ -8640,6 +9224,18 @@
         },
         {
           "name": "DEGENERATE_GEOMETRY",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "EDGE_BAD_SP_NMNL",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "EDGE_BAD_SPCURVE",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "EDGE_BAD_TOL",
           "module": "faulttype.gen.fs"
         },
         {
@@ -8671,7 +9267,19 @@
           "module": "faulttype.gen.fs"
         },
         {
+          "name": "FACE_BAD_EDGE_ORDER",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "FACE_BAD_LOOPS",
+          "module": "faulttype.gen.fs"
+        },
+        {
           "name": "FACE_BAD_VERTEX",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "FACE_DISJOINT_MESH",
           "module": "faulttype.gen.fs"
         },
         {
@@ -8683,7 +9291,51 @@
           "module": "faulttype.gen.fs"
         },
         {
+          "name": "FACE_NO_VTX_AT_SING",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "FACE_SELF_INT",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "FIN_NOT_ED_NEXT_PREV",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "FIN_WRONG_VERTEX",
+          "module": "faulttype.gen.fs"
+        },
+        {
           "name": "GENERAL_FAULT",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "GEOM_OUTSIDE_BOX",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "GEOM_SELF_INT",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "MESH_BAD_MVX_NORMAL",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "MESH_DEGEN_MFACET",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "MESH_FLAT_MFACET",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "MESH_SELF_INT",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "MESH_SLIT",
           "module": "faulttype.gen.fs"
         },
         {
@@ -8695,7 +9347,19 @@
           "module": "faulttype.gen.fs"
         },
         {
+          "name": "REGION_BAD_SHELLS",
+          "module": "faulttype.gen.fs"
+        },
+        {
           "name": "SELF_INTERSECTION",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "SHELL_BAD_SH_SH",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "SHELL_FAS_FRAGMENTED",
           "module": "faulttype.gen.fs"
         },
         {
@@ -8703,7 +9367,51 @@
           "module": "faulttype.gen.fs"
         },
         {
+          "name": "TOPOL_BAD_BOX",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "TOPOL_BAD_CLOSED",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "TOPOL_NOT_G1",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "TOPOL_PARM_DEGEN",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "TOPOL_PHYS_DEGEN",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "TOPOL_SIZE_BOX",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "TOPOL_U_PARM_DEGEN",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "TOPOL_U_PHYS_DEGEN",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "TOPOL_V_PARM_DEGEN",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "TOPOL_V_PHYS_DEGEN",
+          "module": "faulttype.gen.fs"
+        },
+        {
           "name": "UNDEFINED_FACE_SENSE",
+          "module": "faulttype.gen.fs"
+        },
+        {
+          "name": "VERTEX_FIN_CHAINS",
           "module": "faulttype.gen.fs"
         },
         {
@@ -14167,7 +14875,59 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V2880_LOFT_GUIDE_G1_ERROR",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2881_SM_BOOLEAN_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2882_SM_CORNER_BREAK",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2883_HELP_POINTS_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2884_DCM_VERSION_77_5_5",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2885_PLANE_CIRCULAR_EDGE_SUPPORT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2886_SWEEP_TWIST_SCALE_OPTIONS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2887_MBD_HOLE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2888_FIX_SPLIT_FACE_INDETERMINISM",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2889_DERIP_FOR_CUT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V289_EVDISTANCE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2890_BUMP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2891_SWEEP_TWIST_TURNS_LIMIT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2892_SWEEP_TWIST_CONFIGURATION",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14179,7 +14939,63 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V2900_MIDPLANE_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2901_COPY_RELIEFTYPE_ALSO",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2902_SHEET_ALIGNMENT_COEDGE_DIRECTION_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2903_SM_BEND_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2904_RULED_SURFACE_PROJECTED_EDGES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2905_COMPARE_ALL_BEND_LINES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2906_MEASUREMENT_REFERENCE_TYPE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2907_CHAMFER_DIM_CROSSSECTION_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2908_EDIT_CURVE_FIXES_BUMP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2909_REVERT_RULED_SURFACE_PROJECTED_EDGES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V291_HOLE_FEATURE_STANDARD_DEFAULTS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2910_FIX_EDIT_CURVE_EDIT_LOGIC",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2917_NAMED_CSYS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2918_MOVE_FACE_REMOVE_BODY_CHECK",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2919_DRAFT_HISTORY_RECORD_CHANGES",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14187,7 +15003,127 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V2920_ROUTING_CURVE_CONSECUTIVE_BENDS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2921_DCM_VERSION_77_5_6",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2922_SM_CHECK_BEND_SIZE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2923_RULED_SURFACE_PROJECTED_EDGES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2924_CIRCULAR_EDGE_ALIGNMENT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2925_ANNOTATION_PLANE_PARALLEL_CHECK",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2926_UPGRADES_SERVER_REVERT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2927_EMPTY_VIEW_CORRESPONDENCE_ERROR",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2928_PCB_HOLE_TAGGING",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2929_REVOLVE_REMOVE_TYPE_PARAMETER",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V293_HOLE_FEATURE_BLIND_IN_LAST_ERROR_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2930_BUMP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2931_HOLE_TAGGING_FIXES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2933_MERGE_BODY_FAULTS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2934_SM_ASSOCIATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2935_DANGLING_WIRES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2936_SORT_SPLITTING_EDGES_AFTER_FINALIZE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2937_DERIP_ALIGNMENT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2938_SM_CORNER_BREAK",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2939_FACE_IDS_FOR_INTERNAL_DISAMBIGUATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2940_DEDUPLICATE_SWEPT_DEPENDENCIES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2941_SWEPT_FACE_ORDERING",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2942_FIX_SKETCH_TEXT_VARIABLE_IN_PATTERNS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2943_HISTORY_RECORD_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2944_SPLIT_RECORD_TOOL_OWNERSHIP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2945_ROUTING_CURVE_BUMP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2955_SM_DERIVE_HOLE_ATTRIBUTE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2956_DRAWING_HOLE_PRECISION_DEFAULT_NO_SCHEMA",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2957_FIX_MBD_HOLE_MISSING_TOLERANCE_IN_PATTERNS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2958_RULED_SURFACE_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2959_LOFT_TWIST_TOLERANCE",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14195,7 +15131,51 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V2960_DELETE_FAILED_FLAT_BY_PART",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V297_GEOMETRY_BUGS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2970_NAMED_CSYS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2971_PS_VERSION_38_1_195",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2972_BODY_DRAFT_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2973_LOFT_PATH_TOLERANCE_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2974_BEND_PRESERVE_ARC",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2975_SM_FLANGE_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2976_DERIVED_ANNOTATION_MERGE_RANGE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2977_SWEEP_TWIST_AT_THE_MIDDLE_OF_PATH",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2978_DISTANCE_DIMENSION_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2979_FIT_SPLINE_TARGET_LENGTH",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14203,7 +15183,63 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V2980_ANGULAR_DIMENSION_POSITIONER_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2981_BSURF_CURVE_APPROXIMATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2982_SIMULATION_LOAD_HAS_ERROR_AND_ROUTING_CURVE_LENGTH_BUMP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2983_PS_VERSION_38_1_195_REVERT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2984_ANGULAR_DIMENSION_POSITIONER_FIX_2",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2985_SWEEP_TWIST_FIXES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V299_HOLE_FEATURE_FIX_BLIND_IN_LAST_FLIP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2992_GTOL_SYMBOL_VALIDATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2993_DCM_VERSION_77_5_8",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2994_PERSISTENT_CSYS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2995_REMOVE_NAME_WORKAROUND",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2996_STABILIZE_PATTERN_RECORDS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2997_FS_ATTRIB_MERGE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2998_BSURF_CURVE_APPROXIMATION_2",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V2999_HOLE_DIAMETER_AWARE_SCOPE",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14219,7 +15255,71 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V3000_ADD_BACK_MISSING_IMPORT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3001_BOUND_CONV_SP_TRIM_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3002_BSURF_IBC_CHANGES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3003_BOUND_COND_WARN_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3004_FIT_SPLINE_DOC_BUMP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3005_BOUND_COND_WARN_FIX_AFTER_REVERT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3006_SPLIT_FACE_TOLERANT_EDGES_FACE_DISAMBIGUATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3007_MUTUAL_TRIM_MULTI_SURFACE_REVERT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3008_FIX_MBD_INVALID_SYMBOL_MESSAGE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V301_PLANE_DEFAULT_SIZE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3013_INFER_DRAFT_REFERENCES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3014_EXTEND_REMOVE_SCARS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3015_DISAMBIGUATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3016_DONT_ALLOW_JOINT_NEXT_TO_BEND",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3017_NAMED_CSYS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3018_RETURN_ALL_SPLITTING_EDGES_IN_SPLIT_FACE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3019_SPLIT_FACE_ALLOW_FACE_DISAMBIGUATION_FOR_TOLERANT_EDGES",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14227,7 +15327,79 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V3020_GENTLER_SKETCH_TIMEOUT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3021_BSURF_UPDATE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3022_DETAILED_FGS_ERRORS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3023_QV_ADJACENT_CASE_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3024_DISABLE_EQUIVALENCE_PROCESSING",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3025_MATE_CONNECTOR_FIXES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3026_COPY_SKETCH_IMAGE_LIBRARY_DATA",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3027_SWEEP_TRIM_ENDS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3028_QV_ADJACENT_CONFIG_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3029_VERSION_BUMP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V303_FEAT_PATTERN_SKETCH_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3032_END_CAP_GUSSET_FRAME_ATTRIBUTES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3033_ANNOTATION_PLANE_REFERENCE_VERIFICATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3034_HOLE_IN_DEPTH_INTERSECTION_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3035_DERIVED_DECALS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3036_SWEEP_EXTEND_OPTION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3037_HOLE_COSMETIC_THREAD_START_FROM_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3038_SET_PROPERTY_MATERIAL",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3039_LINK_MESSAGE_ERROR",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14235,7 +15407,67 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V3040_DISALLOW_SELF_ERROR_PROPAGATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3041_FGS_ASSEMBLY_COMPLEXITY_ERROR_MESSAGE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3042_MATERIAL_DOC",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3043_TL_CONSOLIDATED_INTERVAL",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3044_SWEEP_EXTEND_OPTION_REVERT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V305_UPGRADE_TEST_FAIL",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3050_HOLE_COSMETIC_THREAD_DEPTH_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3051_MUTUAL_TRIM_ONLY_SPLITTING_EDGES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3052_DCM_VERSION_77_5_9",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3053_MATE_CONNECTOR_CROSS_HIGHLIGHT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3054_VALIDATE_ID_LIST_PROPERTIES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3055_PERSISTENT_CSYS_WRITE_TO_3D",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3056_USE_VARIABLESTUDIODATA_TYPETAG_VAR_STUDIO_REFERENCE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3057_ALLOW_DIAMETER_WITH_FLATNESS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3058_SHEET_METAL_JOG_FEATURE_RELEASE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3059_ROUTING_CURVE_TABLE",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14243,7 +15475,79 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V3060_FLEX_PCB_FEATURES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3061_PCB_K_FACTOR_WARNING",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3062_EXTRACT_SURFACE_AFTER_BREAK_RIPS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3063_PCB_HOLE_TAG_SHEET_METAL",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3064_REVERT_CUSTOM_STANDARD_CONTENT_TAG",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3065_VARSTUDIODATA_CONFIGURATION_NOT_OPTIONAL",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3066_PCB_RESTRICT_UNSUPPORTED_OPERATIONS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3067_ROUTING_CURVE_TABLE_FIXES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3068_DO_SPLITS_UPFRONT_FOR_JOG",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3069_ROUTING_CURVE_TABLE_AND_PCB_HOLE_FIXES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V307_HOLE_FEATURE_FIX_UNDETERMINED_TARGET_BODY_2",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3070_ROUTING_CURVE_TABLE_FIXES_BATCH_2",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3073_QUERY_VARIABLE_BETTER_PROPAGATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3074_SKETCH_DIM_SKETCH_FRAME",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3075_PS_VERSION_38_1_231",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3076_FILTER_NON_RIP_EDGES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3077_SM_JOINT_BEND_CALCULATION_TYPE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3078_SWEEP_EXTEND_OPTION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3079_HOLE_DEPTH_AND_CYLINDER_CAST_FIX",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14251,7 +15555,39 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V3080_ENT_OK_FOR_COLLAPSED_WALL",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3081_CHECK_SPLITS_RESULTS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3082_MOVING_EDGE_OF_MOVING_SURFACE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3083_BUMP",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V309_MOVE_FACE_SUPPORT_360_DEG_ROTATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3092_MULTIPLE_PLANES_SECTION_SUPPORT",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3093_LOFT_SINGLE_PROFILE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3094_SWEEP_EXTEND_PATH_PRESERVES_OPERATION_TYPE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3095_LARGE_INTEGER_LITERALS",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14263,7 +15599,43 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V3104_HOLE_NO_INNER_LOOPS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3105_MASS_OVERRIDE_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3106_FIX_BOOLEAN_ERROR_DISPLAY",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3107_SM_SPLIT_BODY_RECORDS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3108_FIX_FRAME_TRIM_BUG",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3109_REVOLVE_PER_PROFILE_CAP_DATA",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V311_MATECONNECTOR_EDGE_INFERENCE_FIX",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3110_GTOL_ALLOW_MATERIAL_PROJ_COMBO",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3111_ADD_FAULT_TYPES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3112_MATERIAL_AS_PARAMETER",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -14271,11 +15643,79 @@
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V3123_DCM_VERSION_77_5_11",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3124_UPDATE_MBD_ANGULAR_DIMENSION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3125_SUPPORT_HOLES_ON_FORMS_ALPHA",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3126_NOT_CONVERTIBLE_TO_EXPRESSION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3127_BOOLEAN_EDGE_MATCHING",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3128_PATTERN_COLLAPSED_WALLS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3129_BOOLEAN_KEEP_TOOLS_COPY_RECORDS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V313_ORDER_INDEPENDENT_SKETCH_OFFSETS",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
+          "name": "V3130_ROUTING_CURVE_POINT_OVERLAP_FEEDBACK",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3131_THIN_FEATURE_SKETCH_DIMENSION_FACES",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3132_COSMETIC_ENUM_DEFAULT_ALWAYS_VISIBLE",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
           "name": "V314_HOLE_FIX_CYL_CAST_EARLY_RETURN",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3143_ASSIGNMENT_TARGET_EXPRESSIONS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3144_UNIFORM_SCALE_CHECK",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3145_SPLIT_DISAMBIGUATION",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3146_MATERIAL_BUGS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3147_MBD_ANGULAR_DIMENSIONS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3148_CHECK_PART_SECOND_CLASS_TOPOLS",
+          "module": "featurescriptversionnumber.gen.fs"
+        },
+        {
+          "name": "V3149_MATERIAL_LIBRARY_REFERENCE",
           "module": "featurescriptversionnumber.gen.fs"
         },
         {
@@ -16521,6 +17961,20 @@
       ]
     },
     {
+      "name": "FrameAuxiliaryPartType",
+      "module": "frameAttributes.fs",
+      "members": [
+        {
+          "name": "END_CAP",
+          "module": "frameAttributes.fs"
+        },
+        {
+          "name": "GUSSET",
+          "module": "frameAttributes.fs"
+        }
+      ]
+    },
+    {
       "name": "FrameCornerType",
       "module": "frameUtils.fs",
       "members": [
@@ -17025,6 +18479,20 @@
       ]
     },
     {
+      "name": "HoleVersion",
+      "module": "hole.fs",
+      "members": [
+        {
+          "name": "LEGACY",
+          "module": "hole.fs"
+        },
+        {
+          "name": "V3",
+          "module": "hole.fs"
+        }
+      ]
+    },
+    {
       "name": "Icon",
       "module": "icon.gen.fs",
       "members": [
@@ -17207,6 +18675,42 @@
         {
           "name": "VERTEX",
           "module": "routingCurve.fs"
+        }
+      ]
+    },
+    {
+      "name": "JogOffsetAnchor",
+      "module": "sheetMetalBendUtils.fs",
+      "members": [
+        {
+          "name": "INSIDE",
+          "module": "sheetMetalBendUtils.fs"
+        },
+        {
+          "name": "NOMINAL",
+          "module": "sheetMetalBendUtils.fs"
+        },
+        {
+          "name": "OUTSIDE",
+          "module": "sheetMetalBendUtils.fs"
+        }
+      ]
+    },
+    {
+      "name": "JogOffsetBoundingType",
+      "module": "sheetMetalBendUtils.fs",
+      "members": [
+        {
+          "name": "BLIND",
+          "module": "sheetMetalBendUtils.fs"
+        },
+        {
+          "name": "THICKNESS",
+          "module": "sheetMetalBendUtils.fs"
+        },
+        {
+          "name": "UP_TO_ENTITY",
+          "module": "sheetMetalBendUtils.fs"
         }
       ]
     },
@@ -17763,6 +19267,20 @@
       ]
     },
     {
+      "name": "OtherVariableType",
+      "module": "variable.fs",
+      "members": [
+        {
+          "name": "ANY",
+          "module": "variable.fs"
+        },
+        {
+          "name": "MATERIAL",
+          "module": "variable.fs"
+        }
+      ]
+    },
+    {
       "name": "PartingLineSides",
       "module": "draft.fs",
       "members": [
@@ -17777,6 +19295,20 @@
         {
           "name": "TWO_SIDED",
           "module": "draft.fs"
+        }
+      ]
+    },
+    {
+      "name": "PartPurpose",
+      "module": "partpurpose.gen.fs",
+      "members": [
+        {
+          "name": "STANDARD_CONTENT_PART",
+          "module": "partpurpose.gen.fs"
+        },
+        {
+          "name": "UNMARKED",
+          "module": "partpurpose.gen.fs"
         }
       ]
     },
@@ -17859,6 +19391,104 @@
       ]
     },
     {
+      "name": "PcbEntityType",
+      "module": "tag.fs",
+      "members": [
+        {
+          "name": "CUTOUT",
+          "module": "tag.fs"
+        },
+        {
+          "name": "HOLE",
+          "module": "tag.fs"
+        }
+      ]
+    },
+    {
+      "name": "PcbHoleOwner",
+      "module": "tag.fs",
+      "members": [
+        {
+          "name": "ECAD",
+          "module": "tag.fs"
+        },
+        {
+          "name": "MCAD",
+          "module": "tag.fs"
+        },
+        {
+          "name": "UNOWNED",
+          "module": "tag.fs"
+        }
+      ]
+    },
+    {
+      "name": "PcbNonPlatedHolePurpose",
+      "module": "tag.fs",
+      "members": [
+        {
+          "name": "CUSTOM",
+          "module": "tag.fs"
+        },
+        {
+          "name": "MOUNTING",
+          "module": "tag.fs"
+        },
+        {
+          "name": "NONE",
+          "module": "tag.fs"
+        },
+        {
+          "name": "TOOLING",
+          "module": "tag.fs"
+        }
+      ]
+    },
+    {
+      "name": "PcbPlatedHolePurpose",
+      "module": "tag.fs",
+      "members": [
+        {
+          "name": "CUSTOM",
+          "module": "tag.fs"
+        },
+        {
+          "name": "NONE",
+          "module": "tag.fs"
+        },
+        {
+          "name": "PIN",
+          "module": "tag.fs"
+        },
+        {
+          "name": "THERMAL_VIA",
+          "module": "tag.fs"
+        },
+        {
+          "name": "VIA",
+          "module": "tag.fs"
+        }
+      ]
+    },
+    {
+      "name": "PcbUnfoldType",
+      "module": "pcbEnd.fs",
+      "members": [
+        {
+          "name": "UNFOLD_ALL",
+          "module": "pcbEnd.fs"
+        },
+        {
+          "name": "UNFOLD_NONE",
+          "module": "pcbEnd.fs"
+        },
+        {
+          "name": "UNFOLD_SELECTED",
+          "module": "pcbEnd.fs"
+        }
+      ]
+    },
+    {
       "name": "PlaneReference",
       "module": "editCurve.fs",
       "members": [
@@ -17881,6 +19511,20 @@
         {
           "name": "YZPLANE",
           "module": "editCurve.fs"
+        }
+      ]
+    },
+    {
+      "name": "PointsEditType",
+      "module": "routingCurve.fs",
+      "members": [
+        {
+          "name": "MULTI",
+          "module": "routingCurve.fs"
+        },
+        {
+          "name": "SINGLE",
+          "module": "routingCurve.fs"
         }
       ]
     },
@@ -18007,6 +19651,10 @@
         },
         {
           "name": "REVISION",
+          "module": "propertytype.gen.fs"
+        },
+        {
+          "name": "TESSELLATION_QUALITY",
           "module": "propertytype.gen.fs"
         },
         {
@@ -18295,6 +19943,10 @@
         },
         {
           "name": "SKETCH_REGION",
+          "module": "query.fs"
+        },
+        {
+          "name": "SM_APPLICATION_TYPE_FILTER",
           "module": "query.fs"
         },
         {
@@ -18622,6 +20274,10 @@
       "module": "queryVariable.fs",
       "members": [
         {
+          "name": "ADJACENT",
+          "module": "queryVariable.fs"
+        },
+        {
           "name": "ALL_SOLID_BODIES",
           "module": "queryVariable.fs"
         },
@@ -18840,6 +20496,24 @@
         {
           "name": "USE",
           "module": "sketchtooltype.gen.fs"
+        }
+      ]
+    },
+    {
+      "name": "SMApplicationType",
+      "module": "smapplicationtype.gen.fs",
+      "members": [
+        {
+          "name": "FLEXIBLE_PCB",
+          "module": "smapplicationtype.gen.fs"
+        },
+        {
+          "name": "NONE",
+          "module": "smapplicationtype.gen.fs"
+        },
+        {
+          "name": "SHEET_METAL",
+          "module": "smapplicationtype.gen.fs"
         }
       ]
     },
@@ -19214,6 +20888,10 @@
       "module": "smobjecttype.gen.fs",
       "members": [
         {
+          "name": "COLLAPSED_WALL",
+          "module": "smobjecttype.gen.fs"
+        },
+        {
           "name": "CORNER",
           "module": "smobjecttype.gen.fs"
         },
@@ -19430,6 +21108,10 @@
           "module": "surfacetype.gen.fs"
         },
         {
+          "name": "OFFSET",
+          "module": "surfacetype.gen.fs"
+        },
+        {
           "name": "OTHER",
           "module": "surfacetype.gen.fs"
         },
@@ -19452,6 +21134,24 @@
         {
           "name": "TORUS",
           "module": "surfacetype.gen.fs"
+        }
+      ]
+    },
+    {
+      "name": "SweepTwistType",
+      "module": "sweeptwisttype.gen.fs",
+      "members": [
+        {
+          "name": "ANGLE",
+          "module": "sweeptwisttype.gen.fs"
+        },
+        {
+          "name": "PITCH",
+          "module": "sweeptwisttype.gen.fs"
+        },
+        {
+          "name": "TURNS",
+          "module": "sweeptwisttype.gen.fs"
         }
       ]
     },
@@ -19483,6 +21183,14 @@
         },
         {
           "name": "FRAME",
+          "module": "tag.fs"
+        },
+        {
+          "name": "PCB_HOLES",
+          "module": "tag.fs"
+        },
+        {
+          "name": "STANDARD_CONTENT",
           "module": "tag.fs"
         }
       ]
@@ -19526,6 +21234,32 @@
         {
           "name": "UNIDENTIFIED",
           "module": "tessellatedloftreturnstatus.gen.fs"
+        }
+      ]
+    },
+    {
+      "name": "TessellationQuality",
+      "module": "tessellationquality.gen.fs",
+      "members": [
+        {
+          "name": "AUTO",
+          "module": "tessellationquality.gen.fs"
+        },
+        {
+          "name": "COARSE",
+          "module": "tessellationquality.gen.fs"
+        },
+        {
+          "name": "FINE",
+          "module": "tessellationquality.gen.fs"
+        },
+        {
+          "name": "MEDIUM",
+          "module": "tessellationquality.gen.fs"
+        },
+        {
+          "name": "VERY_FINE",
+          "module": "tessellationquality.gen.fs"
         }
       ]
     },
@@ -19837,6 +21571,10 @@
           "module": "uihint.gen.fs"
         },
         {
+          "name": "HIDE_LABEL",
+          "module": "uihint.gen.fs"
+        },
+        {
           "name": "HORIZONTAL_ENUM",
           "module": "uihint.gen.fs"
         },
@@ -19862,6 +21600,10 @@
         },
         {
           "name": "NO_QUERY_VARIABLE",
+          "module": "uihint.gen.fs"
+        },
+        {
+          "name": "NOT_CONVERTIBLE_TO_EXPRESSION",
           "module": "uihint.gen.fs"
         },
         {
@@ -20013,6 +21755,28 @@
         {
           "name": "NUMBER",
           "module": "variabletype.gen.fs"
+        }
+      ]
+    },
+    {
+      "name": "VertexAdjacentEntityType",
+      "module": "queryVariable.fs",
+      "members": [
+        {
+          "name": "ALL",
+          "module": "queryVariable.fs"
+        },
+        {
+          "name": "EDGE",
+          "module": "queryVariable.fs"
+        },
+        {
+          "name": "FACE",
+          "module": "queryVariable.fs"
+        },
+        {
+          "name": "VERTEX",
+          "module": "queryVariable.fs"
         }
       ]
     },
@@ -20425,6 +22189,13 @@
           "required": true
         },
         {
+          "name": "material",
+          "source": "precondition",
+          "type": "MaterialParameter",
+          "label": "Material",
+          "enumType": "MaterialParameter"
+        },
+        {
           "name": "measureFromAxis",
           "source": "precondition",
           "type": "boolean",
@@ -20457,7 +22228,7 @@
           "source": "precondition",
           "type": "VariableMode",
           "label": "Mode",
-          "description": "Whether the variable is measured, assigned or from table.",
+          "description": "Whether the variable is measured, assigned or from import.",
           "required": true,
           "enumType": "VariableMode"
         },
@@ -20476,6 +22247,13 @@
           "label": "Value",
           "description": "Used if variableType is NUMBER.",
           "required": true
+        },
+        {
+          "name": "otherAssigned",
+          "source": "precondition",
+          "type": "OtherVariableType",
+          "label": "Other",
+          "enumType": "OtherVariableType"
         },
         {
           "name": "radius",
@@ -21816,7 +23594,7 @@
     {
       "name": "decal",
       "module": "decal.fs",
-      "signature": "export const decal = defineFeature(function(context is Context, id is Id, definition is map) precondition annotation definition.image is ImageData; annotation \"Filter\" : EntityType.FACE && (GeometryType.PLANE || GeometryType.CYLINDER) && SketchObject.NO && ConstructionObject.NO && ModifiableEntityOnly.YES, \"MaxNumberOfPicks\": 1 } definition.face is Query; annotation",
+      "signature": "export const decal = defineFeature(function(context is Context, id is Id, definition is map) precondition annotation \"Library Definition\" : \"68b0a4bf00245a9b49b6e428\", \"Name\" : \"Image\" } definition.image is ImageData; annotation \"Filter\" : EntityType.FACE && (GeometryType.PLANE || GeometryType.CYLINDER) && SketchObject.NO && ConstructionObject.NO && ModifiableEntityOnly.YES, \"MaxNumberOfPicks\": 1 }",
       "fields": [
         {
           "name": "angle",
@@ -22192,6 +23970,13 @@
           "label": "Edit control points"
         },
         {
+          "name": "editPointMode",
+          "source": "precondition",
+          "type": "EditPointMode",
+          "label": "Edit mode",
+          "enumType": "EditPointMode"
+        },
+        {
           "name": "elevate",
           "source": "precondition",
           "type": "boolean",
@@ -22252,6 +24037,12 @@
           "source": "precondition",
           "type": "number",
           "label": "Control point index"
+        },
+        {
+          "name": "selectedIndices",
+          "source": "precondition",
+          "type": "array",
+          "label": "Control point indices"
         },
         {
           "name": "showDetails",
@@ -22318,6 +24109,15 @@
           "label": "Z offset",
           "nestedPath": [
             "controlPointEdits"
+          ]
+        },
+        {
+          "name": "indexValue",
+          "source": "precondition",
+          "type": "number",
+          "label": "Control point index",
+          "nestedPath": [
+            "selectedIndices"
           ]
         }
       ]
@@ -23577,12 +25377,6 @@
           "type": "number",
           "label": "Magnitude",
           "predicate": "edgeFilletCommonOptions"
-        },
-        {
-          "name": "nonCircularRadius",
-          "source": "precondition",
-          "type": "ValueWithUnits",
-          "label": "Radius"
         },
         {
           "name": "otherRadius",
@@ -25497,6 +27291,23 @@
           "defaultValue": "true"
         },
         {
+          "name": "attachmentOption",
+          "source": "precondition",
+          "type": "AttachmentOption",
+          "label": "Attachment",
+          "description": "if not AttachmentOption.NONE the mate connector will be attached to either owner or a selected entity. Default is AttachmentOption.NONE @autocomplete AttachmentOption.NONE",
+          "required": false,
+          "enumType": "AttachmentOption"
+        },
+        {
+          "name": "attachTo",
+          "source": "precondition",
+          "type": "Query",
+          "label": "Attach to",
+          "description": "@requiredIf { attachmentOption is AttachmentOption.TO_SELECTION} Face or body to which the mate connector will be attached. The mate connector will follow transformations of this face or body.",
+          "required": true
+        },
+        {
           "name": "entityInferenceType",
           "source": "precondition",
           "type": "EntityInferenceType",
@@ -25572,7 +27383,7 @@
           "source": "precondition",
           "type": "Query",
           "label": "Select owner entity",
-          "description": "@requiredIf {requireOwnerPart is not false} Part on which to attach the resulting mate connector @autocomplete ownerPart",
+          "description": "@requiredIf {requireOwnerPart is not false} The owner body of the mate connector: when the owner is brought into an assembly, owned mate connectors will be brought in and move rigidly with it @autocomplete ownerPart",
           "required": true
         },
         {
@@ -25961,20 +27772,20 @@
     {
       "name": "mutualTrim",
       "module": "mutualTrim.fs",
-      "signature": "export const mutualTrim = defineFeature(function(context is Context, id is Id, definition is map) precondition annotation \"Filter\" : EntityType.BODY && BodyType.SHEET && ModifiableEntityOnly.YES && SketchObject.NO && ConstructionObject.NO, \"MaxNumberOfPicks\" : 1 } definition.body1 is Query; annotation definition.keepOtherSide1 is boolean; annotation",
-      "description": "Trim two adjacent surfaces by extending intersections to complete the trim.",
+      "signature": "export const mutualTrim = defineFeature(function(context is Context, id is Id, definition is map) precondition annotation \"Filter\" : EntityType.BODY && BodyType.SHEET && ModifiableEntityOnly.YES && SketchObject.NO && ConstructionObject.NO} definition.body1 is Query; annotation definition.keepOtherSide1 is boolean; annotation \"Filter\" : EntityType.BODY && BodyType.SHEET && ModifiableEntityOnly.YES && SketchObject.NO && ConstructionObject.NO }",
+      "description": "Trim two adjacent sets of contiguous surfaces by extending intersections to complete the trim.",
       "fields": [
         {
           "name": "body1",
           "source": "precondition",
           "type": "Query",
-          "label": "First surface"
+          "label": "First set of surfaces"
         },
         {
           "name": "body2",
           "source": "precondition",
           "type": "Query",
-          "label": "Second surface"
+          "label": "Second set of surfaces"
         },
         {
           "name": "keepOtherSide1",
@@ -26369,6 +28180,16 @@
           "required": true
         },
         {
+          "name": "adjacencyType",
+          "source": "predicate",
+          "type": "AdjacencyType",
+          "label": "Shared",
+          "description": "If selectionType is ADJACENT, @eg AdjacencyType.VERTEX will cause the variable to contain entities that share at least a vertex with seedQuery entities @eg AdjacencyType.EDGE will cause the variable to contain entities that share at least an edge with seedQuery entities",
+          "required": true,
+          "predicate": "initialQueryPredicate",
+          "enumType": "AdjacencyType"
+        },
+        {
           "name": "boundedFacesBounds",
           "source": "predicate",
           "type": "Query",
@@ -26403,6 +28224,17 @@
           "description": "Description of the variable. Maximum length of 256 characters.",
           "required": true,
           "defaultValue": "\"\""
+        },
+        {
+          "name": "edgeAdjacentEntityType",
+          "source": "predicate",
+          "type": "EdgeAdjacentEntityType",
+          "label": "Select",
+          "description": "If selectionType is ADJACENT and adjacencyType is AdjacencyType.EDGE, a filter on resulting entities",
+          "required": true,
+          "predicate": "initialQueryPredicate",
+          "enumType": "EdgeAdjacentEntityType",
+          "defaultValue": "EdgeAdjacentEntityType.ALL"
         },
         {
           "name": "edgeConvexityType",
@@ -26502,6 +28334,15 @@
           "predicate": "initialQueryPredicate"
         },
         {
+          "name": "seedQuery",
+          "source": "predicate",
+          "type": "Query",
+          "label": "Entities",
+          "description": "If selectionType is ADJACENT, one or more entities whose adjacent neighbors are queried",
+          "required": true,
+          "predicate": "initialQueryPredicate"
+        },
+        {
           "name": "seedType",
           "source": "predicate",
           "type": "SeedType",
@@ -26538,6 +28379,17 @@
           "description": "Whether to highlight the entities contained in the created variable. }}",
           "required": true,
           "defaultValue": "true"
+        },
+        {
+          "name": "vertexAdjacentEntityType",
+          "source": "predicate",
+          "type": "VertexAdjacentEntityType",
+          "label": "Select",
+          "description": "If selectionType is ADJACENT and adjacencyType is AdjacencyType.VERTEX, a filter on resulting entities",
+          "required": true,
+          "predicate": "initialQueryPredicate",
+          "enumType": "VertexAdjacentEntityType",
+          "defaultValue": "VertexAdjacentEntityType.ALL"
         },
         {
           "name": "booleanOperation",
@@ -26967,6 +28819,12 @@
           "enumType": "RoutingCurveType"
         },
         {
+          "name": "hasTargetLength",
+          "source": "precondition",
+          "type": "boolean",
+          "label": "Target length"
+        },
+        {
           "name": "preselectedEntities",
           "source": "precondition",
           "type": "Query",
@@ -26978,6 +28836,12 @@
           "type": "CurveStep",
           "label": "Step",
           "enumType": "CurveStep"
+        },
+        {
+          "name": "targetLength",
+          "source": "precondition",
+          "type": "ValueWithUnits",
+          "label": "Target length"
         }
       ]
     },
@@ -27037,7 +28901,7 @@
           "name": "edges",
           "source": "precondition",
           "type": "Query",
-          "label": "Edges for ruled surface path"
+          "label": "Edges and curves for ruled surface path"
         },
         {
           "name": "oppositeAngle",
@@ -27406,6 +29270,12 @@
       "description": "Feature performing an [opSweep], followed by an [opBoolean]. For simple sweeps, prefer using [opSweep] directly.",
       "fields": [
         {
+          "name": "angle",
+          "source": "precondition",
+          "type": "ValueWithUnits",
+          "label": "Rotation angle"
+        },
+        {
           "name": "bodyType",
           "source": "precondition",
           "type": "ExtendedToolBodyType",
@@ -27427,6 +29297,12 @@
           "predicate": "surfaceJoinStepScopePredicate"
         },
         {
+          "name": "ccw",
+          "source": "precondition",
+          "type": "boolean",
+          "label": "Twist opposite direction"
+        },
+        {
           "name": "defaultScope",
           "source": "predicate",
           "type": "boolean",
@@ -27443,10 +29319,28 @@
           "defaultValue": "true"
         },
         {
+          "name": "extendToFullPath",
+          "source": "precondition",
+          "type": "boolean",
+          "label": "Extend to full path"
+        },
+        {
           "name": "flipWall",
           "source": "precondition",
           "type": "boolean",
           "label": "Flip wall"
+        },
+        {
+          "name": "hasScale",
+          "source": "precondition",
+          "type": "boolean",
+          "label": "Scale"
+        },
+        {
+          "name": "hasTwist",
+          "source": "precondition",
+          "type": "boolean",
+          "label": "Twist"
         },
         {
           "name": "lockDirectionQuery",
@@ -27482,6 +29376,18 @@
           "label": "Sweep path"
         },
         {
+          "name": "pathOppositeDirection",
+          "source": "precondition",
+          "type": "boolean",
+          "label": "Opposite direction"
+        },
+        {
+          "name": "pitch",
+          "source": "precondition",
+          "type": "ValueWithUnits",
+          "label": "Pitch length"
+        },
+        {
           "name": "profileControl",
           "source": "precondition",
           "type": "ProfileControlMode",
@@ -27494,6 +29400,13 @@
           "source": "precondition",
           "type": "Query",
           "label": "Faces and sketch regions to sweep"
+        },
+        {
+          "name": "scaleFactor",
+          "source": "precondition",
+          "type": "number",
+          "label": "Scale factor",
+          "defaultValue": "1.0"
         },
         {
           "name": "surfaceOperationType",
@@ -27535,6 +29448,21 @@
           "defaultValue": "true"
         },
         {
+          "name": "turns",
+          "source": "precondition",
+          "type": "number",
+          "label": "Revolutions",
+          "defaultValue": "1"
+        },
+        {
+          "name": "twistType",
+          "source": "precondition",
+          "type": "SweepTwistType",
+          "label": "Twist type",
+          "enumType": "SweepTwistType",
+          "defaultValue": "SweepTwistType.TURNS"
+        },
+        {
           "name": "wallShape",
           "source": "precondition",
           "type": "Query",
@@ -27545,97 +29473,15 @@
     {
       "name": "tag",
       "module": "tag.fs",
-      "signature": "export const tag = defineFeature(function(context is Context, id is Id, definition is map) precondition annotation definition.tagPurpose is TagPurpose; if (definition.tagPurpose == TagPurpose.FRAME) annotation definition.sketch is FeatureList; annotation",
-      "description": "Tag an entity with metadata. The metadata will be used for formed and frame features.",
+      "signature": "export const tag = defineFeature(function(context is Context, id is Id, definition is map) precondition annotation definition.tagPurpose is TagPurpose; if (definition.tagPurpose == TagPurpose.FRAME) defineFrameTagParams(definition); } else if (definition.tagPurpose == TagPurpose.FORM)",
+      "description": "Tag an entity with metadata. The metadata will be used for formed and frame features, imported to PCB Studio, or used to identify a part as standard content.",
       "fields": [
-        {
-          "name": "additionalColumns",
-          "source": "precondition",
-          "type": "array",
-          "label": "Additional columns"
-        },
-        {
-          "name": "alignmentPoints",
-          "source": "precondition",
-          "type": "Query",
-          "label": "Sketch points"
-        },
-        {
-          "name": "cSysMateConnector",
-          "source": "precondition",
-          "type": "Query",
-          "label": "Form origin mate connector",
-          "description": "If none selected, this feature will create one at Origin"
-        },
-        {
-          "name": "description",
-          "source": "precondition",
-          "type": "string",
-          "label": "Description"
-        },
-        {
-          "name": "flatFormSketch",
-          "source": "precondition",
-          "type": "FeatureList",
-          "label": "Sketch for flat view",
-          "enumType": "FeatureList"
-        },
-        {
-          "name": "negativePart",
-          "source": "precondition",
-          "type": "Query",
-          "label": "Part to remove"
-        },
-        {
-          "name": "positivePart",
-          "source": "precondition",
-          "type": "Query",
-          "label": "Part to add"
-        },
-        {
-          "name": "showDefaultAlignmentPoints",
-          "source": "precondition",
-          "type": "boolean",
-          "label": "Show default points",
-          "defaultValue": "true"
-        },
-        {
-          "name": "sketch",
-          "source": "precondition",
-          "type": "FeatureList",
-          "label": "Sketch profile",
-          "enumType": "FeatureList"
-        },
-        {
-          "name": "standard",
-          "source": "precondition",
-          "type": "string",
-          "label": "Standard"
-        },
         {
           "name": "tagPurpose",
           "source": "precondition",
           "type": "TagPurpose",
           "label": "Tag purpose",
           "enumType": "TagPurpose"
-        },
-        {
-          "name": "header",
-          "source": "precondition",
-          "type": "string",
-          "label": "Header",
-          "nestedPath": [
-            "additionalColumns"
-          ]
-        },
-        {
-          "name": "value",
-          "source": "precondition",
-          "type": "string",
-          "label": "Value",
-          "nestedPath": [
-            "additionalColumns"
-          ]
         }
       ]
     },

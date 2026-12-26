@@ -1,0 +1,26 @@
+FeatureScript 3149;
+import(path : "onshape/std/geometry.fs", version : "3149.0");
+
+export enum DemoMode
+{
+    SIMPLE,
+    DETAILED
+}
+
+/// Doubles the input value for the demo.
+function doubleValue(value is number) returns number
+{
+    return value * 2;
+}
+
+export function demo() returns number
+{
+    const mode = DemoMode.SIMPLE;
+    const value = mode == DemoMode.DETAILED ? 4 : 2;
+    return doubleValue(value);
+}
+
+export function demoEdges() returns Query
+{
+    return qEverything(EntityType.EDGE);
+}

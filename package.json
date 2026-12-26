@@ -1,9 +1,9 @@
 {
   "name": "featurescript-language-support",
   "displayName": "FeatureScript Language Support",
-  "description": "Syntax and semantic highlighting for Onshape FeatureScript.",
+  "description": "Offline highlighting, hovers, completions and code navigation for Onshape FeatureScript.",
   "publisher": "onshape-fs",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "homepage": "https://github.com/gatrall/featurescript-language-support#readme",
   "repository": {
     "type": "git",
@@ -18,7 +18,8 @@
   "keywords": [
     "featurescript",
     "onshape",
-    "syntax",
+    "cad",
+    "syntax highlighting",
     "semantic highlighting"
   ],
   "license": "MIT",
