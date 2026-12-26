@@ -816,11 +816,23 @@ function dedupe(symbols: StdlibSymbol[]): StdlibSymbol[] {
 
 async function main(): Promise<void> {
   const offline = process.argv.includes("--offline");
+  const mirrorArgIndex = process.argv.indexOf("--mirror");
+  const requestedMirror = mirrorArgIndex >= 0 ? process.argv[mirrorArgIndex + 1] : undefined;
+  if (mirrorArgIndex >= 0 && (!requestedMirror || requestedMirror.startsWith("--"))) {
+    throw new Error("--mirror requires a path to a standard-library checkout");
+  }
+  const mirrorRoot = requestedMirror ? resolve(requestedMirror) : defaultMirror;
+  if (requestedMirror && !(await exists(mirrorRoot))) {
+    throw new Error(`Standard library mirror does not exist: ${mirrorRoot}`);
+  }
   const symbols: StdlibSymbol[] = [...manualBuiltins, ...manualRequiredSymbols];
   let sources: SourceFile[] = [];
 
-  if (await exists(defaultMirror)) {
-    sources = await readMirrorSources(defaultMirror);
+  if (await exists(mirrorRoot)) {
+    sources = await readMirrorSources(mirrorRoot);
+    if (sources.length === 0) {
+      throw new Error(`No FeatureScript files found in ${mirrorRoot}`);
+    }
     for (const source of sources) {
       symbols.push(...extractFromSource(source.text, source.module));
     }

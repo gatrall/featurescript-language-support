@@ -1,5 +1,11 @@
 # Change Log
 
+## 0.1.7 (unreleased)
+
+- Improve first-run instructions and ship a reusable local demo with a language-provider smoke test.
+- Refresh generated standard-library metadata from the pinned 3149 MIT-licensed snapshot.
+- Document release verification, publisher identity and the explicit sideload-to-Marketplace update path.
+
 ## 0.1.6
 
 - Show enum variants in hovers for local and generated standard-library enums.
